@@ -1,6 +1,6 @@
-[![Oluwamayowa Bolujo — Software Engineering and Applied AI](mayowa.jpg)](https://mayowabolujo.github.io/)
+[![Mayowa Bolujo — Software Engineering and Applied AI](mayowa.jpg)](https://mayowabolujo.github.io/)
 
-I’m **Mayowa**, a software engineering student at Seneca Polytechnic in Toronto. I started with phone repair at Carlcare in Lagos, then worked as a Senior Technician at EcoFlow Nigeria. Now I’m learning to write software and evaluate machine learning models.
+I’m **Mayowa Bolujo**, a software engineering student at Seneca Polytechnic in Toronto. I started with phone repair at Carlcare in Lagos, then worked as a Senior Technician at EcoFlow Nigeria. Now I’m learning to write software and evaluate machine learning models.
 
 [Personal website](https://mayowabolujo.github.io/) · [LinkedIn](https://www.linkedin.com/in/oluwamayowa-bolujo-13931737b/) · [Résumé](https://mayowabolujo.github.io/Mayowa-Bolujo.pdf)
 
