@@ -1,34 +1,14 @@
-# Oluwamayowa Bolujo
+[![Oluwamayowa Bolujo — Software Engineering and Applied AI](mayowa.jpg)](https://mayowabolujo.github.io/)
 
-**Software Engineering Student · Seneca Polytechnic · Toronto, Canada**
+I’m **Mayowa**, a software engineering student at Seneca Polytechnic in Toronto. I started with phone repair at Carlcare in Lagos, then worked as a Senior Technician at EcoFlow Nigeria. Now I’m learning to write software and evaluate machine learning models.
 
-I'm pursuing a **Bachelor of Engineering in Software Engineering (Honours)** at Seneca Polytechnic, with a growing focus on **artificial intelligence, machine learning, and building practical software**.
+[Personal website](https://mayowabolujo.github.io/) · [LinkedIn](https://www.linkedin.com/in/oluwamayowa-bolujo-13931737b/) · [Résumé](https://mayowabolujo.github.io/Mayowa-Bolujo.pdf)
 
-Before starting my degree, I worked as a **Senior Technician at EcoFlow**, where I developed experience in technical diagnostics, troubleshooting, and solving complex problems. I’m bringing that hands-on perspective into software engineering.
+### What I’m working on
 
-## What I'm working toward
+- **C and C++** — I modelled a parallel RLC circuit and built a grocery list program with input checks and tax calculations. [Inspect the circuit output and try the receipt](https://mayowabolujo.github.io/#work).
+- **ReValue AI** — Rostislav Sorokin and I proposed a system to compare appliance refurbishment with parts recovery. This [AI-assisted Python experiment](https://github.com/mayowabolujo/mayowabolujo.github.io/tree/main/revalue) uses synthetic data to explore evaluation before there are real repair outcomes.
+- **Azure Machine Learning** — Our team compared classifiers on two datasets and explored what K-means finds in unlabelled measurements. [Read the project notes](https://github.com/mayowabolujo/mayowabolujo.github.io/blob/main/PROJECTS.md).
+- **KRAVVN Digital Solutions** — I founded a small web venture and built AI-assisted real estate and travel concepts. [Explore the briefs](https://mayowabolujo.github.io/#kravvn).
 
-- Building and documenting real-world software and AI/ML projects
-- Strengthening my programming, algorithms, and software design skills
-- Exploring the full ML workflow—from data preparation and evaluation to deployment
-- Preparing for software engineering and AI/ML co-op opportunities
-
-## Technical interests
-
-**Programming:** C/C++, Python  
-**Areas of interest:** Software engineering, machine learning, AI applications, data-driven systems  
-**Currently developing:** Project documentation, testing, and deployment practices
-
-## Projects
-
-I'm building out this portfolio. As projects are completed, I'll feature the repositories here with explanations, demos, and technical documentation.
-
-## Connect
-
-- **GitHub:** [@mayowabolujo](https://github.com/mayowabolujo)
-- **LinkedIn:** Coming soon
-- **Portfolio:** In development
-
----
-
-*Interested in learning, building, and collaborating on meaningful software projects.*
+I’m developing my Python and model evaluation skills. I’d like to work with a team building software for people who diagnose, service or manage equipment. I’m open to co-op opportunities in software engineering and applied ML.
