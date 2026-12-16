@@ -6,9 +6,9 @@ I’m **Mayowa Bolujo**, a software engineering student at Seneca Polytechnic in
 
 ### What I’m working on
 
-- **C and C++** — I modelled a parallel RLC circuit and built a grocery list program with input checks and tax calculations. [Inspect the circuit output and try the receipt](https://mayowabolujo.github.io/#work).
-- **ReValue AI** — Rostislav Sorokin and I proposed a system to compare appliance refurbishment with parts recovery. This [AI-assisted Python experiment](https://github.com/mayowabolujo/mayowabolujo.github.io/tree/main/revalue) uses synthetic data to explore evaluation before there are real repair outcomes.
-- **Azure Machine Learning** — Our team compared classifiers on two datasets and explored what K-means finds in unlabelled measurements. [Read the project notes](https://github.com/mayowabolujo/mayowabolujo.github.io/blob/main/PROJECTS.md).
-- **KRAVVN Digital Solutions** — I founded a small web venture and built AI-assisted real estate and travel concepts. [Explore the briefs](https://mayowabolujo.github.io/#kravvn).
+- **C and C++** — I modelled a parallel RLC circuit and built a grocery list program with input checks and tax calculations. [Why the first sample reads zero](https://mayowabolujo.github.io/work/circuit/).
+- **ReValue AI** — Rostislav Sorokin and I proposed a system to [compare appliance refurbishment with parts recovery](https://mayowabolujo.github.io/work/repair/). This [AI-assisted Python experiment](https://github.com/mayowabolujo/mayowabolujo.github.io/tree/main/revalue) uses synthetic data to explore evaluation before there are real repair outcomes.
+- **Azure Machine Learning** — Our team compared classifiers on two datasets and explored what K-means finds in unlabelled measurements. [Read the project notes](https://mayowabolujo.github.io/work/evaluation/).
+- **KRAVVN Digital Solutions** — As founder and web developer, I built AI-assisted real estate and travel concepts. [Explore the briefs](https://mayowabolujo.github.io/#kravvn).
 
-I’m developing my Python and model evaluation skills. I’d like to work with a team building software for people who diagnose, service or manage equipment. I’m open to co-op opportunities in software engineering and applied ML.
+My next step is to test model predictions on equipment the model hasn’t seen before. I’m learning Python and model evaluation to get there. I’d like to work with a team building software for people who diagnose, service or manage equipment. I’m open to co-op opportunities in software engineering and applied ML.
